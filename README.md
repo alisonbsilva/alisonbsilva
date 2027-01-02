@@ -1,18 +1,15 @@
 <div>
   <h1 align="center">Oi Tudo bem? Eu sou o <a href="https://www.linkedin.com/in/alisonbsilva/"><i>Alison Silva</i></a> 😃️</h1>
-  <p align="center">Sou desenvolvedor Front-End <!-- <a href="https://www.betrybe.com/"><i>Trybe</i></a> e compartilho meu aprendizado no meu canal no <a href="https://www.youtube.com/channel/UCViaNBT0SIeiVnZSEEtIfjw?sub_confirmation=1"><i>YouTube</i></a><span> 👉🏽️</span>
+  <p align="center">Sou desenvolvedor Full Stack e Mobile <!-- <a href="https://www.betrybe.com/"><i>Trybe</i></a> e compartilho meu aprendizado no meu canal no <a href="https://www.youtube.com/channel/UCViaNBT0SIeiVnZSEEtIfjw?sub_confirmation=1"><i>YouTube</i></a><span> 👉🏽️</span>
   <a align="rigth"  href="https://www.youtube.com/channel/UCViaNBT0SIeiVnZSEEtIfjw?sub_confirmation=1" target="_blank">
     <img width="10%" align="center" valign="middle" src="https://img.shields.io/youtube/channel/subscribers/UCViaNBT0SIeiVnZSEEtIfjw?label=iCode&style=social  " target="_blank" />
   </a><br>
   <p align="center">Já se inscreve aí e vem codar comigo, tua contribuição será muito bem vinda, vlw mesmo! 😉️</h2>
 </div> -->
 
-<div align="center">
-  <a href="https://github.com/alisonbsilva">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=alisonbsilva&count_private=true&include_all_commits=true&show_icons=true&theme=dracula&hide_border=false&show_owner=true"/>
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alisonbsilva&theme=dracula&hide_border=false&&layout=compact"/>
-  </a>
-</div>
+<p align="center">Desenvolvo aplicações web e mobile com React, Next.js, TypeScript, Node.js e React Native.</p>
+<p align="center">Projetos: Loja no Link, plataforma de e-commerce em desenvolvimento, e Meu Carrinho, app Android de listas de compras.</p>
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.alisonbsilva.calcularCompras">Meu Carrinho na Google Play</a></p>
 
 <div align="center" valign="top"><br>
   <img align="center" alt="React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
